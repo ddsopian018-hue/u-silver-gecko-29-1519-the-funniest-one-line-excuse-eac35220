@@ -2,10 +2,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "Sorry — I was counting the 47 ceiling tiles to stay awake and tile 31 proposed, so I couldn't just leave before the vows.";
+  "Sorry — I take notes by osmosis: forehead on page four of the agenda, eyes shut, absorbing the budget through my eyebrows. Go ahead, quiz me.";
 
-/* Countable-detail frame: 47 tiles, tile 31 proposes — specific enough
-   to stay fresh, short enough to sound blurted on waking. */
+/* Osmosis-notes frame: forehead on the agenda, budget absorbed through
+   the eyebrows, capped by the bluff "quiz me" — one picturable mechanism. */
 if (line.length < 1 || line.length > 160 || line.includes("\n")) {
   throw new Error(`entry line must be a single line of 1-160 chars, got ${line.length}`);
 }
